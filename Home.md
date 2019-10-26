@@ -1,0 +1,205 @@
+api fetch should be done in 'componentDidMount' why ?
+'componentDidMount' is after 'render'
+
+what is error boundary ?
+one component can render multiple child components and those in turn can render their children 
+
+
+'flux' is used for 'unidirectional' data flow 
+this is NOT 2 way .
+it is more of a pattern rather than a library .
+Popular alternatives to 'flux' is 'Redux' 
+( he also stated that it is being used for state management ! ? ) 
+
+
+
+why 'react router' ?
+if you need multiple pages / views 
+your app does not need to go to server 
+this means page transitions are instantaneous 
+
+why node ?
+it allows us to run js on server 
+node includes npm 
+npm includes huge number of useful libraries
+it is like a repo and dependency manager 
+package manager like maven in java - npm's role is the same for java script 
+
+what is babel ?
+it 'transpiles' new js in our code into a format that is acceptable on all browsers that yet do not support modern js syntax.
+NOTE : in react we use JSX 
+Browsers cannot handle JSX 
+Babel will transform / convert JSX into javascript that browsers can run !
+So JSX is abstraction over plain old js 
+JSX is easier to write 
+
+javascript history ?
+1997			ES1				first release
+2009			ES5
+2015			ES2015			huge release with ground breaking changes 
+2016			ES2016			small release 
+2017			ES2017			Async/Await
+2018			ES2018			Rest/Spread dynamic imports
+
+why webpack ?
+it is a bundler which will bundle styles images etc 
+no need to configure webpack when we use 'create'react-app' since this app uses webpack !
+
+why eslint ?
+like checkstyle and pmd 
+
+
+vscode tricks :
+File >> Preferences >> Settings >> 
+Search for 'formatOnSave' 
+You will get a checkbox for this setting 
+make sure this setting is checked
+
+now everytime we save - prettier will autoformat our code !
+
+add es6linter as a part of vscode extensions to check code quality 
+
+
+details about 'package.json' :
+it is the configuration file for our project 
+it has one attribute in it : "private" : true / false 
+setting it to true ( private = true ) ensures that we dont publish our app to npm 
+
+we also have a section called 'dependencies' 
+this defines our project dependencies 
+
+one of the dependencies would be 'react-scripts' 
+the react-scripts contains configurations for various tools like 'babel' 'webpack' 'eslint' etc 
+
+so when we use 'create-react-app' we do not have to do any of this since all of this comes bundled together with this app.
+Otherwise we would have had to do all of this setup
+
+so this is a nice starting point 
+create-react-app is also called CRA in many forums !
+
+'scripts' 
+this section is where useful scripts are specified 
+we can even roll up our own scripts and add them in this section 
+
+'eslintconfig' 
+this section in CRA uses CRA configuration for eslint for code quality checks 
+( CRA has this eslint preconfigured ! ) 
+
+'browserlist '
+This specifies what versions the application supports 
+again CRA comes with predeafult configured support for specified browser versions !
+
+
+note about css :
+in new js we can import css files and use them !
+
+note about mocking api calls :
+there are a number of options such as 'json server'
+
+
+note about node / npm :
+in npm we create a npm shortcut / command to run desired script 
+by convention  we can define a shortcut starting with 'start' and name of the shortcut.
+then node will always run the pre script when we ask to execute the script with shortcut 
+
+Notes about JSON server :
+this is a great mocking tool 
+in addition it will even write the changed data to a json db file 
+so we can even simulate real create / update / delete / select behaviour !!! 
+
+any script that you create you can also create a comman
+what is 'deep linking' ?
+
+react concepts :
+other frameworks 'put js in html'
+react and jsx puts 'html in js' - polar opposite of what other frameworks do !
+
+different ways to create react components :
+4 ways :
+createClass , ES class , Function , Arrow function 
+
+createClass : ( this is no longer popular )
+var abc = React.createClass({
+		render:function () {
+			return(
+				<h3>hello world</h3>
+			);
+		}
+	}
+});
+
+JS class component : ( this is what we will use for some of the components ) 
+class HelloWorld extends React.Component{
+	render(){
+		return(
+			<h3>hellow world</h3>
+		);
+	}
+}
+
+Function component: ( this will be used extensively )
+function HelloWorld(props){
+	return(
+		<h3>hellow world</h3>
+	);
+}
+
+Arrow functions : ( this is shorter terser syntax , use this or Function component above )
+const HelloWorld = () => <h3>hellow world</h3>
+
+NOTE for arrow functions assigned variable should be 'const'
+
+when to use Function Components Vs Class components ?
+dont have to use 'this' so less confusion 
+less code is required for function components 
+NOTE : with React hooks function components can almost do everything that class components do !
+
+so it is preferred to write function components ! as compared to class components 
+
+if you are using react version 16.8 you would need to use class components 
+after 16.8 with react hooks you almost dont need class components 
+
+conclusion : as far as possible use function based components 
+
+
+about modules :
+es modules - everything in modules is private by default 
+which is why we need to export to make our module available to others 
+
+about CRA :
+CRA is configured to look at 'index.js' at root 
+so a react app created WITHOUT cra would not be using the index.js at root !
+
+about named imports :
+This is an example:
+import {render} from "react-dom"; 
+
+this is similar to :
+import ReactDOM from "react-dom"; 
+const render = ReactDOM.render ;
+
+So in both cases we are creating a variable 'const' that s assigned the function 'ReactDOM.render' !!!
+
+JS basics about assigning functions to variables :
+This is a CORE and critical concept to understand 
+In JS you can assign functions to variables !
+this is a radical concept which we have not encountered while programming in java !
+Ex : 
+const abc = ReactDOM.render;
+here render function is assigned to variable 'abc' 
+
+about ReactFragment:
+when we want to return more than 1 html element we have to wrap them within <div>
+so this adds extra <div> unnecessarily.
+to avoid this we can use <ReactFragment> which we can use to enclose other html elements 
+this avoids adding an unnecessary extra div tag 
+
+note about react router :
+
+
+
+useful tools :
+mockapi 
+babeljs.io ( website to play with jsx js css etc )  Extremely useful to test out your jsx and js 
+
+
