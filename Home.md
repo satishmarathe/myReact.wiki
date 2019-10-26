@@ -264,3 +264,8 @@ NOTE - in above example the state of the earlier attribute is NOT impacted ( use
 **Hooks:**
 as of react 16.8 almost everything can be done with function based components using Hooks .
 So class based components would hardly be required.
+
+There are 10 hooks provided by React out of which 3 are more commonly used:
+* useState - handle state
+* useEffect - side effects
+* useContext - access data in context
