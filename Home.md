@@ -1,5 +1,6 @@
 api fetch should be done in 'componentDidMount' why ?
-'componentDidMount' is after 'render'
+'componentDidMount' is called immediately **AFTER ** _the component is mounted_.
+the component **MUST** be mounted **_BEFORE we call setState_**
 
 what is error boundary ?
 one component can render multiple child components and those in turn can render their children 
@@ -231,4 +232,11 @@ Now here is an example of passing a value to this component:
 mockapi 
 babeljs.io ( website to play with jsx js css etc )  Extremely useful to test out your jsx and js 
 
+NOTE:
+props is immutable ( cannot be changed ) 
+if we need to change values we should use 'state'
+in case of state - we need to use setState
+
+**Notes about render:**
+Render is invoked whenever state or props changes.
 
