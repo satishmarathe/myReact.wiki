@@ -247,16 +247,16 @@ An alternate to Promise is async / await
 **Notes about state:**
 State is mutable and can change.
 Here is an example of how state is changed :
-`class App extends React.Component{
-   state = {
-   userName: 'abc'
-   };
+`class App extends React.Component{`
+   `state = {`
+   `userName: "abc"`
+   `};`
 
-   componentDidMount(){
-     //call an API and get results back 
-     this.setState({courses: return_value_from_API})
-   }
-}`
+   `componentDidMount(){`
+     `//call an API and get results back `
+     `this.setState({courses: return_value_from_API})`
+   `}`
+`}`
 
 NOTE - we should set state by using the method 'setState'
 NOTE - in above example the state of the earlier attribute is NOT impacted ( userName ) while we set state in componentDidMount 
