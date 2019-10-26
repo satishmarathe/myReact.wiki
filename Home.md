@@ -241,3 +241,6 @@ in case of state - we need to use setState
 **Notes about render:**
 Render is invoked whenever state or props changes.
 
+**Notes about Promise:**
+An alternate to Promise is async / await
+
