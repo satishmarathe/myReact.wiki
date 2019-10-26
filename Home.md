@@ -1,6 +1,7 @@
 api fetch should be done in 'componentDidMount' why ?
 'componentDidMount' is called immediately **AFTER ** _the component is mounted_.
 the component **MUST** be mounted **_BEFORE we call setState_**
+Since the component is mounted before we reach this step we can safely setstate in this method.
 
 what is error boundary ?
 one component can render multiple child components and those in turn can render their children 
