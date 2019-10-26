@@ -216,9 +216,15 @@ this avoids adding an unnecessary extra div tag
 
 note about react router :
 
+**Note about Props:**
+they allow us to pass properties to components.
+Ex:
+function App(props){
+return <p>hello {props.username}</p>
+}
 
 
-useful tools :
+**useful tools :**
 mockapi 
 babeljs.io ( website to play with jsx js css etc )  Extremely useful to test out your jsx and js 
 
