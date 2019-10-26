@@ -219,9 +219,11 @@ note about react router :
 **Note about Props:**
 they allow us to pass properties to components.
 Ex:
-function App(props){
+
+`function App(props){
 return <p>hello {props.username}</p>
-}
+}`
+Here the component App expects that it is passed a property by name of 'username'
 
 
 **useful tools :**
