@@ -260,3 +260,7 @@ Here is an example of how state is changed :
 
 NOTE - we should set state by using the method 'setState'
 NOTE - in above example the state of the earlier attribute is NOT impacted ( userName ) while we set state in componentDidMount 
+
+**Hooks:**
+as of react 16.8 almost everything can be done with function based components using Hooks .
+So class based components would hardly be required.
