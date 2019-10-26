@@ -188,6 +188,26 @@ Ex :
 const abc = ReactDOM.render;
 here render function is assigned to variable 'abc' 
 
+1. NOTE we can also define a function inside another function !!!
+Ex:
+function App() {
+  function getPage() {
+    if (window.location.pathname === "/about") {
+      return <AboutPage />;
+    } else {
+      return <HomePage />;
+    }
+  }
+
+  return (
+    <div className="container-fluid">
+      <Header />
+      {getPage()}
+    </div>
+  );
+}
+
+
 about ReactFragment:
 when we want to return more than 1 html element we have to wrap them within <div>
 so this adds extra <div> unnecessarily.
