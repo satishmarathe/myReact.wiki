@@ -224,7 +224,8 @@ Ex:
 return <p>hello {props.username}</p>
 }`
 Here the component App expects that it is passed a property by name of 'username'
-
+Now here is an example of passing a value to this component:
+`<App username="abc" />`
 
 **useful tools :**
 mockapi 
