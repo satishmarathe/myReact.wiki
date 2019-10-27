@@ -456,3 +456,133 @@ setting up a development environment :
 	( https://gist.github.com/coryhouse/29bd1029b623beb4c7f79b748dcba844 )
 #7	this file contains all of our dependencies required - to install them run the command :
 	npm install 
+
+***
+npm basics ( start on Oct 07 2019 ) 
+----------------------------------------------------------------
+npm is a 'package manager' 
+
+'package' is a directory with more than 1 file while 'module' is a single file 
+
+when we work with npm we are actually working with 'packages'
+
+common use of npm is to work with other peopls sample project 
+typical workflow is :
+git clone <others project >>
+
+once project is cloned - then we need to 'install'
+
+command to install is :
+npm install 
+
+this will install any dependencies noted in the 'package.json' of the project you cloned 
+( so this seems similar to maven pom file ) 
+
+
+NOTE:
+npm maintains configurations in a file called : .npmrc
+location typically is : C:\Users\smarathe
+
+NOTE :
+to install dependencies the dependency needs to have its 'package.json' defined in 'package.json'
+
+package.json file :
+used to track the dependencies / libraries that your project needs .
+
+how to create package.json file ?
+command is :
+npm init 
+
+the above is an interactive script 
+
+NOTE:
+the installed dependencies could have 'start' defined in 'scripts' section of 
+to install 3rd party packages ( dependencies ) :
+npm install <<name_of_dependency>>
+
+to install a package / dependency :
+npm install <package_name>
+
+
+
+if you dont know the name of the dependency to install but you have its github link :
+you can still install using the command : ( !!! ) 
+npm install <<URL of package >> 
+
+sometimes you need to install a git 'jist' 
+( jist are sometimes created when we want to test some stuff before we commit to a branch ) 
+npm install gist:hash 
+
+to list installed packages :
+npm list --depth 0
+
+sometimes 
+
+***
+oct 04 2019:
+webpack 
+
+webpack works very well with react 
+
+earlier js did not need builds 
+
+why webpack ?
+	#1
+	when browser sends request to server - there can be a lot of back and forth communication 
+	( browser asks for css, js etc files from server ) 
+	
+	since we as developers try to work in components ( we create a js file for each component ) there can be 100's of components ( files ) 
+	so now when browser needs these files it will request the server 
+	as a result a lot of back and forth will occur.
+	
+	solution >> the browser does not care whether the js code is in 1 file or multiple files 
+	so what we do is bundle / combine all js files into a common single file 
+	this is what webpack does !!!
+	
+	#2 size of code 
+	most servers will bundle down stuff before sending it over n/w 
+	in js there is a lot of whitespace ( which occupies bytes ) 
+	using 'minifiers' it reduces empty space and also tries to optimise further by refactoring code to reduce lines of code ) 
+	thus size of code is reduced and improves application performance 
+	
+	#3 browsers only support older versions of js 
+	'transpilers' can change the new js code to a version that browsers support 
+	so in development we can use features of ECMA script 6 but browsers only support ECMA script 5 
+	( ex : default method parameter value is only supported in ecma 6  ) 
+	
+	#4 linting 
+	this is more like checkstyle , pmd ! 
+	NOTE : IDE will alsohelp in linting 
+	
+	so all of these things can be taken care of by using webpack  so building js is now becoming a default step !
+	
+alternatives to webpack :
+	2 types >> server side tools 
+	task runners >> grunt and gulp 
+	lots of things can be done - has loads of features 
+	so you could also use grunt / gulp 
+
+	another tool is browserify.
+	
+webpack works well with npm ( not bower ) 
+webpack needs us to work with 'module system'
+
+different types of module system:
+amd , commonjs ,ES6 modules 
+
+working with webpack : commandline 
+
+to install webpack : ( needs node ) 
+npm install webpack -g 
+( -g flag is to install it globally ) 
+I am assuming it is like setting it on PATH in windows ?
+
+
+	
+	
+	
+	
+questions:
+what are modules ( module system - which is required for file order ) 
+
+***
