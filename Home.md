@@ -269,3 +269,99 @@ There are 10 hooks provided by React out of which 3 are more commonly used:
 * useState - handle state
 * useEffect - side effects
 * useContext - access data in context
+
+
+***
+Hooks :
+only work with function based components 
+
+with hooks introduced in react 16.8 we dont need class based components 
+with hooks we can almost do everything with function based components 
+hooks work with state and props 
+since we do not use class based components we do not have to deal with 'this' which is confusing 
+
+3 types of hooks most commpnly used :
+useContext 
+useState 
+
+Ex of Hook 'useState'
+
+import React , {useState} from "react";
+
+function App(){
+
+	const [email,setEmail] = useState("");
+	
+	( the above line initiates state called 'email' with a setter function for that state called 'setEmail' )
+	( on the RHS the state attribute 'email' is initialised with empty string specified.
+	( we could have initialised it with a value this way too : )
+	const [email,setEmail] = useState("abc");
+	
+}
+
+Ex of Hook 'useEffect'
+it runs immediately after each render 
+it handles side effects when react renders 
+in below example useEffect gets called when user clicks the button 
+this is like componentDidMount and componentDidUpdate 
+
+import React , {useEffect} from "react";
+function App(){
+	const[count,setCount] = useState(0);
+		
+	<button onClick={() => {setCount(count + 1)}}>click me </button>
+	
+	useEffect(
+		() => {
+			document.title = "You clicked ${count} times ";
+		}
+	);
+}
+
+Note in above example of 'useEffect' we need to provide a second parameter 
+This parameter will specify on what condition should this react hook be invoked 
+if we do not specify this hook then the hook could get continuosly invoked.
+
+so :
+	useEffect(
+		() => {
+			document.title = "dude you clicked it ${count} times !!!";
+		},<count>
+	);
+
+so when we use reactHook's 'useEffect' then this hook can get triggered when :
+componentDidMOunt , domponentWillUnmount, and componentDidUpdate  ( life cycle events in class based component ) 
+
+
+with Hooks you can share logic across components 
+
+
+Hook rules :
+can only be called from function components 
+hooks must be declared at the top ( cannot be declared conditionally ) 
+
+note:
+all function based components receive props as their default argument 
+probably we cannot pass any more arguments to function components 
+
+propTypes are only available in development mode 
+
+
+what is a 'named import ' ?
+Ex:
+import { Route } from "react-router-dom";
+
+Here the way we import 'Route' is called 'named import'
+
+advantage of Routing :
+complete reloading of app is avoided , no posting back to server anymore 
+page reloads is avoided when we use routing 
+
+this is done by using Link rather than <a />
+
+rather than 'Link' use 'NavLink' so that it can be styled 
+Link / NavLink should be used instead of <a />
+
+
+
+***
