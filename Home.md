@@ -365,3 +365,94 @@ Link / NavLink should be used instead of <a />
 
 
 ***
+place all test files within a folder called __tests__
+or
+any files named as *.spec.js OR *.test.js will be tested by jest 
+
+jest globals :
+it and describe 
+
+they are methods to which we pass a function - and jest will execute that function 
+
+
+***
+#1
+Use VSCode
+
+#2
+prettier plugin for vscode 
+	install plugin 
+	after installation >> File >> Preferences >> settings >> search for 'formatOnSave' >> check the checkbox 
+	Now whenever you save the extension will format your code .
+
+#3
+eslint plugin for VSCODE
+
+#4
+on command prompt navigate to desired directory and run the command :
+npx create-react-app@3.0.1 ps-flux
+
+This will set up a vanilla template react project.
+
+#5
+use npm to install following additional components:
+flux ( used for state mgmt ) 
+react-router-dom
+bootstrap
+
+command:
+npm install flux@3.1.3 react-router-dom@5.0.0 bootstrap@4.3.1
+
+#6
+delete all files in 'src' folder except index.js 
+
+#7
+import css in 'index.css'
+webpack will handle this 
+
+#8
+set up a mock api ( ) >> we will use json server  
+	one of the many advantages is you can set 'timeout' and observe your ui how it behaves
+	so we get a lot of control
+	
+#9
+install  json server and a few other packages :
+npm install -D cross-env@5.2.0 npm-run-all@4.1.5 json-server@0.15.0
+
+-D will ensure that these packages will be written under dev dependencies when written to package.json 
+cross env is a utility to set env variables 
+npm run all utility to run scripts 
+json-server mocking server 
+
+-------------------------------------------------------------------------------------------------------------
+axios is a good mocking library 
+
+we have decided to try 'nock'
+
+install 'nock' locally:
+npm install --save-dev nock
+--------------------------------------------------------------------------------------------------------------
+to mock fetch - we will try : 'fetch-mock'
+
+NOTE : jest tests run in node AND node does NOT have 'fetch'
+so we need a library here too 
+so we will try : 'isomorphic-fetch'
+
+add them both as dev time dependencies 
+
+
+
+
+
+
+***
+setting up a development environment :
+#1	choosing editor >> use VS code 
+#2	import editorconfig plugin to VS Code
+#3	create a new workspace in VS Code
+#4	add desired folder into workspace ( this is where we will start building our code )
+#5	install node and npm 
+#6	get sample json package file from gitgub cory house example and save it in project folder root 
+	( https://gist.github.com/coryhouse/29bd1029b623beb4c7f79b748dcba844 )
+#7	this file contains all of our dependencies required - to install them run the command :
+	npm install 
