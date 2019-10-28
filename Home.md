@@ -586,3 +586,6 @@ questions:
 what are modules ( module system - which is required for file order ) 
 
 ***
+some good ui libraries for table pagination:
+https://www.npmjs.com/package/react-table
+https://mdbootstrap.com/docs/react/tables/pagination/
