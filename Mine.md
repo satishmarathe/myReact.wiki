@@ -96,6 +96,10 @@ https://stackoverflow.com/questions/43327963/what-status-code-should-we-return-i
 general coding details:
 https://stackoverflow.com/questions/3167427/is-this-considered-an-inline-anonymous-method
 https://stackoverflow.com/questions/1594667/war-vs-ear-file/22985786
+https://stackoverflow.com/questions/9579958/system-setproperty-used-by-a-thread-impacts-other-thread-in-communication-to-ext/9580288#9580288
+https://stackoverflow.com/questions/49234304/how-to-set-system-properties-dynamically-via-java-code-in-tomcat-8-not-through?noredirect=1&lq=1
+https://stackoverflow.com/questions/25321114/java-custom-classloading-and-rmi
+
 
 
 weblogic specific:
@@ -109,6 +113,11 @@ https://stackoverflow.com/questions/3659726/weblogic-ejb-deployement-classes-in-
 https://stackoverflow.com/questions/56248233/rmi-client-deployed-on-weblogic-get-classnotfoundexception?noredirect=1#comment99121692_56248233
 https://stackoverflow.com/questions/12093346/maven-ear-plugin-is-not-including-jarmodule-into-application-xml
 https://stackoverflow.com/questions/32518188/how-to-include-all-jars-in-a-directory-to-an-ear-using-maven
+
+spring:
+https://stackoverflow.com/questions/46668418/microservice-return-response-first-and-then-process-the-request
+https://www.baeldung.com/spring-deferred-result
+https://stackoverflow.com/questions/51006913/increasing-connection-timeout-for-tomcat-in-spring-boot
 
 
 maven:
