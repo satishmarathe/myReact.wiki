@@ -72,3 +72,15 @@ https://stackify.com/java-logging-best-practices/
 http://hanoo.org/index.php?article=how-to-generate-logs-in-java
 https://stackoverflow.com/questions/5950557/good-examples-using-java-util-logging
 
+AP testing design concepts:
+https://medium.com/@shashiraja/convert-postman-api-tests-to-mocha-10705af6e37a
+https://medium.com/testcult/getting-started-with-api-automation-3cf394240afb
+https://stackoverflow.com/questions/39513246/how-to-create-a-junit-test-for-rest-web-service
+https://stackoverflow.com/questions/51322267/testing-a-service-with-rest-api-call-in-java-ee-application-using-junit-and-mock
+https://dzone.com/articles/how-to-use-swagger-ui-for-api-testing
+https://clearpoint.digital/blog/introduction-to-microservice-test-automation-with-cucumber-jvm-and-openapi/
+https://www.baeldung.com/jersey-test
+https://twitter.com/philipp_hauer
+https://phauer.com/2016/testing-restful-services-java-best-practices/
+https://phauer.com/2015/restful-api-design-best-practices/
+
