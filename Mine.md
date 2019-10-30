@@ -51,3 +51,24 @@ https://www.codepedia.org/ama/error-handling-in-rest-api-with-jersey/
 design caching:
 https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo
 
+design logging:
+https://stackify.com/logging-logback/
+https://stackoverflow.com/questions/963492/in-log4j-does-checking-isdebugenabled-before-logging-improve-performance
+https://stackoverflow.com/questions/105852/conditional-logging-with-minimal-cyclomatic-complexity/105908#105908
+https://stackoverflow.com/questions/22306237/make-logback-write-to-the-console-locally-but-to-log-file-on-server
+https://stackoverflow.com/questions/7839565/logging-levels-logback-rule-of-thumb-to-assign-log-levels
+https://stackoverflow.com/questions/15549388/java-logging-across-multiple-environments
+https://www.igorkromin.net/index.php/2015/05/12/are-guard-statements-like-isdebugenabled-necessary-when-using-log4j/
+https://gualtierotesta.wordpress.com/notify-CoachUser-20170725?aHR0cHM6Ly9ndWFsdGllcm90ZXN0YS53b3JkcHJlc3MuY29tLzIwMTUvMTEvMjkvdGhlLTUtamF2YS1sb2dnaW5nLXJ1bGVzLw==;obtwJVTiAm33m3Rgwm5X0nCo9ZWAiobrllZNfEq8VDk=
+http://www.slf4j.org/faq.html#logging_performance
+https://stackoverflow.com/questions/48828503/do-logger-always-read-debug-even-if-level-is-set-to-info-and-does-it-have-any-si
+https://stackoverflow.com/questions/7284093/is-it-ok-to-log-the-source-class-name-and-method-name-in-a-java-product
+https://stackify.com/9-logging-sins-java/
+https://wiki.base22.com/btg/java-logging-standards-and-guidelines-2361.html
+https://stackoverflow.com/questions/23114018/java-logger-entering-and-exiting-methods
+https://stackoverflow.com/questions/906233/logging-in-java-and-in-general-best-practices
+https://stackoverflow.com/questions/2257234/difference-in-using-java-util-logging-and-log4j-loggers
+https://stackify.com/java-logging-best-practices/
+http://hanoo.org/index.php?article=how-to-generate-logs-in-java
+https://stackoverflow.com/questions/5950557/good-examples-using-java-util-logging
+
