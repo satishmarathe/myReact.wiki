@@ -92,3 +92,27 @@ https://stackoverflow.com/questions/19199872/best-practice-for-restful-post-resp
 https://softwareengineering.stackexchange.com/questions/314066/restful-api-should-i-be-returning-the-object-that-was-created-updated
 https://stackoverflow.com/questions/1860645/create-request-with-post-which-response-codes-200-or-201-and-content
 https://stackoverflow.com/questions/43327963/what-status-code-should-we-return-if-the-post-succeeds-but-does-not-result-in-cr
+
+general coding details:
+https://stackoverflow.com/questions/3167427/is-this-considered-an-inline-anonymous-method
+https://stackoverflow.com/questions/1594667/war-vs-ear-file/22985786
+
+
+weblogic specific:
+https://stackoverflow.com/questions/18179379/weblogic-application-classloading-of-utility-jar-classes-from-other-jars-in-the
+https://stackoverflow.com/questions/1565804/classnotfoundexception-for-class-file-on-classpath
+https://stackoverflow.com/questions/1457863/what-causes-and-what-are-the-differences-between-noclassdeffounderror-and-classn
+https://maven.apache.org/plugins/maven-ear-plugin/examples/including-a-third-party-library-in-application-xml.html
+https://stackoverflow.com/questions/31583968/how-to-specify-order-of-jar-class-loading-in-weblogic
+https://stackoverflow.com/questions/1325595/weblogic-ear-classloading
+https://stackoverflow.com/questions/3659726/weblogic-ejb-deployement-classes-in-jar-inside-ear-are-not-accessible?rq=1
+https://stackoverflow.com/questions/56248233/rmi-client-deployed-on-weblogic-get-classnotfoundexception?noredirect=1#comment99121692_56248233
+https://stackoverflow.com/questions/12093346/maven-ear-plugin-is-not-including-jarmodule-into-application-xml
+https://stackoverflow.com/questions/32518188/how-to-include-all-jars-in-a-directory-to-an-ear-using-maven
+
+
+maven:
+https://stackoverflow.com/questions/1870149/in-maven2-whats-the-simplest-way-to-build-a-war-and-the-ear-to-contain-that-wa
+https://stackoverflow.com/questions/27689425/how-to-make-maven-build-of-child-module-with-parent-module
+https://stackoverflow.com/questions/56625915/how-to-compile-and-build-war-before-creating-an-ear?noredirect=1#comment99824440_56625915
+
