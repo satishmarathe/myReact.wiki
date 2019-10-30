@@ -84,3 +84,9 @@ https://twitter.com/philipp_hauer
 https://phauer.com/2016/testing-restful-services-java-best-practices/
 https://phauer.com/2015/restful-api-design-best-practices/
 
+API response code design:
+https://blog.restcase.com/rest-api-error-codes-101/
+https://stackoverflow.com/questions/19199872/best-practice-for-restful-post-response
+https://softwareengineering.stackexchange.com/questions/314066/restful-api-should-i-be-returning-the-object-that-was-created-updated
+https://stackoverflow.com/questions/1860645/create-request-with-post-which-response-codes-200-or-201-and-content
+https://stackoverflow.com/questions/43327963/what-status-code-should-we-return-if-the-post-succeeds-but-does-not-result-in-cr
