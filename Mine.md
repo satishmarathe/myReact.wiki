@@ -34,6 +34,8 @@ https://stackoverflow.com/questions/4451702/task-priorities-in-eclipse
 https://blog.codecentric.de/en/2013/04/again-10-tips-on-java-debugging-with-eclipse/
 https://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Freference%2Fviews%2Fshared%2Fref-forcereturn.htm
 https://stackoverflow.com/questions/11646999/change-variable-value-eclipse-in-debug-perspective-at-run-time
+https://stackoverflow.com/questions/12348567/jump-to-method-call-from-method-definition-in-eclipse-java-perspective
+https://stackoverflow.com/questions/25207561/jump-to-beginning-end-of-block-in-eclipse
 
 
 Design decisions general:
