@@ -125,3 +125,16 @@ https://stackoverflow.com/questions/1870149/in-maven2-whats-the-simplest-way-to-
 https://stackoverflow.com/questions/27689425/how-to-make-maven-build-of-child-module-with-parent-module
 https://stackoverflow.com/questions/56625915/how-to-compile-and-build-war-before-creating-an-ear?noredirect=1#comment99824440_56625915
 
+good reads:
+https://blog.cleancoder.com/uncle-bob/2014/05/14/TheLittleMocker.html
+https://stackoverflow.com/questions/22651711/junit-test-for-service-and-dao-layer
+https://blog.codecentric.de/en/2017/07/mocks-real-thing-tips-better-unit-testing/
+https://www.testwithspring.com/save-time-by-writing-less-test-code/?utm_source=petri-kainulainen&utm_medium=web&utm_content=data-access-tests-start&utm_campaign=test-with-spring-course-presales
+https://www.petrikainulainen.net/programming/testing/writing-tests-for-data-access-code-unit-tests-are-waste/
+https://techbeacon.com/app-dev-testing/no-1-unit-testing-best-practice-stop-doing-it
+https://rbcs-us.com/documents/Why-Most-Unit-Testing-is-Waste.pdf
+https://rbcs-us.com/documents/Segue.pdf
+https://www.red-gate.com/blog/database-development/database-unit-testing-wrong
+https://stackoverflow.com/questions/346372/whats-the-difference-between-faking-mocking-and-stubbing
+https://blog.jooq.org/2014/06/26/stop-unit-testing-database-code/
+http://vinayshivaswamy.blogspot.com/notify-CoachUser-20170725?aHR0cDovL3ZpbmF5c2hpdmFzd2FteS5ibG9nc3BvdC5jb20vMjAxNC8xMi9qbmRpLWxvb2t1cC1pbi1zcHJpbmctYm9vdC5odG1s;N1MfAJxogBkWiJpCO4BDdttMR+zy7KrZn9eOXLSCQaI=
