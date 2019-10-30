@@ -1,0 +1,53 @@
+https://generalassemb.ly/education?format=events  ( good site for details ) 
+
+reactsrap is good for UI ( css ) 
+reactbootstrap table 2 is also good for table data representation 
+
+Favorites:
+GIT :
+https://stackoverflow.com/questions/2047465/how-can-i-delete-a-file-from-a-git-repository
+https://stackoverflow.com/questions/9929457/how-do-i-exit-the-results-of-git-diff-in-git-bash-on-windows
+https://stackoverflow.com/questions/1505948/how-do-i-remove-a-single-file-from-the-staging-area-undo-git-add
+https://stackoverflow.com/questions/31281679/how-to-undo-local-changes-to-a-specific-file
+
+Weblogic:
+https://stackoverflow.com/questions/8933993/hot-deploy-with-weblogic-server
+https://stackoverflow.com/questions/6781204/war-loads-differently-on-weblogic-when-inside-an-ear-why
+
+Swagger:
+https://idratherbewriting.com/learnapidoc/pubapis_openapi_activity.html
+http://apihandyman.io/writing-openapi-swagger-specification-tutorial-part-4-advanced-data-modeling/
+http://apihandyman.io/writing-openapi-swagger-specification-tutorial-part-1-introduction/
+https://swagger.io/docs/specification/adding-examples/
+
+eclipse tricks:
+https://stackoverflow.com/questions/26411764/is-it-possible-to-modify-the-response-of-a-function-in-eclipse-while-debugging
+https://stackoverflow.com/questions/8943396/how-to-print-java-objects-current-value-in-debug-console-in-eclipse
+https://stackoverflow.com/questions/575336/how-to-detect-when-a-variable-changes-value
+https://stackoverflow.com/questions/12348567/jump-to-method-call-from-method-definition-in-eclipse-java-perspective/12348629
+https://stackoverflow.com/questions/950129/how-to-execute-some-function-in-eclipse-while-debugging-a-java-program
+https://stackoverflow.com/questions/5300697/how-do-i-stop-the-error-log-view-showing-in-eclipse
+https://stackoverflow.com/questions/7194326/how-to-use-conditional-breakpoint-in-eclipse
+https://stackoverflow.com/questions/4331336/how-to-step-back-in-eclipse-debugger
+https://stackoverflow.com/questions/20491453/how-to-skip-loops-while-debugging-java-code
+https://stackoverflow.com/questions/4451702/task-priorities-in-eclipse
+https://blog.codecentric.de/en/2013/04/again-10-tips-on-java-debugging-with-eclipse/
+https://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Freference%2Fviews%2Fshared%2Fref-forcereturn.htm
+https://stackoverflow.com/questions/11646999/change-variable-value-eclipse-in-debug-perspective-at-run-time
+
+
+Design decisions general:
+https://stackoverflow.com/questions/2451049/do-resource-bundles-in-java-support-runtime-string-substitution
+https://stackoverflow.com/questions/1829564/java-resourcebundle-performance
+https://zcox.wordpress.com/notify-CoachUser-20170725?aHR0cHM6Ly96Y294LndvcmRwcmVzcy5jb20vMjAwOS8wNi8yMi91c2UtZXhjZXB0aW9ucy10by1zZW5kLWVycm9yLXJlc3BvbnNlcy1pbi1qZXJzZXkv;/wP47ZB6OhNLmKBet23qgIt3e6juqw8McepWS2HrHkU=
+https://stackoverflow.com/questions/28858450/handling-multiexception-of-jersey
+https://stackoverflow.com/questions/26796363/catch-all-exceptions-and-also-return-custom-errors-in-jersey
+https://stackoverflow.com/questions/12806386/standard-json-api-response-format
+https://medium.com/studioarmix/learn-restful-api-design-ideals-c5ec915a430f
+https://medium.com/@shazow/how-i-design-json-api-responses-71900f00f2db
+https://www.igorkromin.net/index.php/2017/11/09/a-custom-exception-mapper-and-writer-for-a-restful-jax-rs-jersey-service/
+https://www.codepedia.org/ama/error-handling-in-rest-api-with-jersey/
+
+design caching:
+https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo
+
