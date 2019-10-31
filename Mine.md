@@ -138,3 +138,32 @@ https://www.red-gate.com/blog/database-development/database-unit-testing-wrong
 https://stackoverflow.com/questions/346372/whats-the-difference-between-faking-mocking-and-stubbing
 https://blog.jooq.org/2014/06/26/stop-unit-testing-database-code/
 http://vinayshivaswamy.blogspot.com/notify-CoachUser-20170725?aHR0cDovL3ZpbmF5c2hpdmFzd2FteS5ibG9nc3BvdC5jb20vMjAxNC8xMi9qbmRpLWxvb2t1cC1pbi1zcHJpbmctYm9vdC5odG1s;N1MfAJxogBkWiJpCO4BDdttMR+zy7KrZn9eOXLSCQaI=
+
+***
+This is an example of post - both on client side and server side :
+Server side:
+@CrossOrigin
+	@PostMapping("/api/v1/clearance/search")
+	public ResponseEntity<?> getSearchedClearances(@RequestBody Clearance clearanceRequest) {
+
+client side this is the function defined in a utility class:
+export function searchClearance(course) {
+  return fetch("http://localhost:9090/api/v1/clearance/search", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({
+      ...course
+    })
+  })
+    .then(handleResponse)
+    .catch(handleError);
+}
+
+we then use this utility class:
+import * as clearanceApi from "../api/clearanceApi";
+
+then on click of search button:
+clearanceApi.searchClearance(course).then(_clearances => {
+      setClearances(_clearances);
+      
+    });
