@@ -557,3 +557,153 @@ maximumPoolSize is set to Integer.MAX_VALUE
 keepAliveTime is 60 seconds for this one.
 
 the cached thread pool may grow without bounds to accommodate any amount of submitted tasks.
+
+
+***
+started >> July 07 2019 2:35 PM 
+completionstage , completablefuture pipeline of synchronous tasks : Java 8
+handling errors with try/catch will not work very well 
+building pipelines which will perform
+
+Stream api knowledge is nice 
+Lambda is also good to have 
+
+Problem statement:
+we want to launch a 'task'
+get the result from the task
+then using this result launch another 'task'
+
+Concrete problem statement:
+we have a list of primary keys 
+we want to read list of users using these PK 
+then we should feed the list of users to second task 
+second task will send email to list of users 
+
+Reading users from database will take some time :
+network latency , db computation will take time.
+
+Task1 we do not want to block using synchronous code.
+
+if we use asynchronous coding - which thread will get db details and which thread will send emails ?
+
+we can call 'cancel' on 'future' method 
+( this cancel is non blocking )
+
+when we do future.get - it is a blocking call and it prevents us to execute the next task on completion of first task
+
+how does the spawned thread return a result to calling thread without blocking is the question we need to answer.
+this is not possible with ExecutorService .
+
+we need to trigger a task on completion of first task 
+we also need to specify in which thread the second task is executed 
+
+--------------------------------------------------------------------------------------------------------------------------
+concept of asynchronous operation 
+what is a task 
+how has the task been used before CF 
+how to launch a task async way - various patterns 
+
+CF is almost same as Future except ..... it has more methods and capabilities.
+
+Difference from 1.5 ( ES ) approach and this approach is now we no longer use ES
+We call it in new way like this:
+CF<void> cf = CF.runAsync(task);
+( the above is void since in this example we are running a Runnable task which does not return anything )
+
+this will return a CF and not a Future 
+CF does not work with callables 
+
+However CF will work with 'Supplier'
+so we will need to change the task from 'Callable' to 'Supplier'
+So now we will call :
+Supplier<String> task = () -> { //return a string };
+CF<String> cf = CF.supplyAsync(task);
+Here we will get back a string 
+
+NOTE almost all cases we can change code from Callable to Supplier
+Only exception is if the task is throwing any checked exception.
+
+Supplier signature does not throw any checked Exception in its signature hence we cannot have tasks that throw checked exceptions.
+
+In ES we have a pool of threads in which tasks are executed.
+However in case of CF we do not have any such pool of threads.
+So in which thread are the tasks executed ?
+The tasks are executed in the 'Common Fork / Join pool'
+This pool is launched by default by JVM starting with Java 1.8 
+( It is simply a ES with some special implementations )
+NOTE:
+Infact we can pass an explicit ES as a parameter !
+
+Similarities in CF and ES when we use a 'Runnable' task :
+Runnable task = () -> { SOP("Hello world");}
+
+ES e1 = Executors.newSingleThreadExecutor();
+Future<?> future = e1.submit(task);
+
+Usinf CF:
+CF<Void> cf = CF.runAsync(task,e1); // here we are explicitly passing ES
+
+This is also true about Callable and Supplier 
+ES will accept Callable but CF will accept Supplier
+So simply create Supplier task and then pass this task to CS AND ES
+
+A CF technically is a Java class.
+It implements 2 interfaces >> Future and CompletionStage
+CS provides methods to 'chain' tasks
+
+In CF and CS a task has a 'state'
+the task may be:
+running 
+completed normally
+completed with exceptions
+
+Future has 5 methods :
+2 methods to get results ( blocking and with timeout )
+cancel ( to cancel a task ) 
+isDone
+isCancelled 
+
+CF brings 5 methods :
+join >> similar to get but it will not throw any checked exception but can throw unchecked exception
+getNow >> checks if task is done and if not done will cancel the task 
+complete
+obtrude
+
+completeExceptionally
+obtrudeException
+
+
+complete:
+checks if the task is done or not 
+if task is done by calling 'join' or 'get' will return the value of the task
+
+if not done - it will interrupt the task 
+and sets the return value as the value which is passed as parameter
+
+obtrude 
+checks if task is done 
+if done it will force the return value as the value which was passed as parameter  
+if not done - it will interrupt the task
+and sets the return value as the value which is passed as parameter
+this method should not be used in normal conditions 
+it should be used in error conditions 
+
+completeExceptionally
+will force completion of task if it is not done 
+when we call join or get we will get an exception 
+
+obtrudeException(Throwable)
+will force completion of task irrespective of whether it is done or not.
+join or get will throw an exception 
+
+NOTE - exception thrown by get / join is not the same as the one sent as a parameter to this method.
+
+NOTE about common fork join pool 
+this is because it consists of 'daemon' threads which do not prevent the JVM from exiting.
+The main thread ( non daemon thread ) completed without giving the common fork join pool an opportunity to execute 
+
+NOTE - if we use ES and pass it to CF - then JVM will not exit 
+
+
+
+
