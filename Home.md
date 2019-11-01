@@ -1,3 +1,7 @@
+To search for files within jar files there is a nice utility :
+https://github.com/eurozulu/Findclass/tree/master/dist
+
+
 NOTES:
 #1	Reactstrap / MDBootstrap looks to be a good UI library.
 			              ( Ref : https://dev.to/a_reiterer/5-ui-libraries-to-use-with-react-3mfh )
